@@ -1,7 +1,0 @@
-1、参数编译文件：config.py
-2、数据加载文件：datagenerators.py
-3、训练文件：train1.py;UNETRAIN.py
-4、测试数据文件：test.py;UNeTest.py
-5.模型文件：nets文件夹下的.py文件
-6.函数文件：utils.py
-7、数据预处理文件：dicon文件转化png.py;批量创建文件夹.py
