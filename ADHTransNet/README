@@ -1,0 +1,7 @@
+1、参数编译文件：config_ADHTarans.py
+2、数据加载文件：datagenerators_10_fold.py
+3、训练文件：train_ADHTrans_10_fold.py
+4、测试数据文件：test_ADHTrans_10_fold.py
+5.模型文件：nets文件夹下的.py文件
+6.函数文件：utils.py
+
